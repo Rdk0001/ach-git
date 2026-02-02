@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smd Carrelage | Vitrine & Devis</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <div class="logo">Smd Carrelage</div>
+        <div class="nav-links">
+          <a href="#produits">Produits</a>
+          <a href="#services">Services</a>
+          <a href="#devis">Devis</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+      <div class="hero-content">
+        <span class="tag">Vitrine carrelage premium</span>
+        <h1>Le carrelage qui sublime vos espaces.</h1>
+        <p>
+          Smd Carrelage vous accompagne dans vos projets de rénovation et d'aménagement intérieur avec
+          des collections modernes, résistantes et élégantes.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#produits">Découvrir la collection</a>
+          <a class="btn ghost" href="#devis">Demander un devis</a>
+        </div>
+        <div class="hero-highlights">
+          <div>
+            <strong>+120</strong>
+            <span>Références en stock</span>
+          </div>
+          <div>
+            <strong>15 ans</strong>
+            <span>D'expertise terrain</span>
+          </div>
+          <div>
+            <strong>48h</strong>
+            <span>Délais de réponse devis</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="produits" class="section">
+        <div class="section-title">
+          <h2>Nos collections de carrelage</h2>
+          <p>Choisissez votre ambiance et demandez un devis en un clic.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-image warm"></div>
+            <h3>Travertin Clair</h3>
+            <p>Aspect naturel et chaleureux pour salons et terrasses.</p>
+            <ul>
+              <li>Formats 60x60 et 80x80</li>
+              <li>Finition mate antidérapante</li>
+              <li>Disponible immédiatement</li>
+            </ul>
+            <button class="btn secondary" data-product="Travertin Clair">Demander un devis</button>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image stone"></div>
+            <h3>Grès Cérame Graphite</h3>
+            <p>Parfait pour un style industriel moderne et robuste.</p>
+            <ul>
+              <li>Formats 30x60 et 60x120</li>
+              <li>Ultra résistant</li>
+              <li>Compatible chauffage au sol</li>
+            </ul>
+            <button class="btn secondary" data-product="Grès Cérame Graphite">Demander un devis</button>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image marble"></div>
+            <h3>Marbre Blanc Lux</h3>
+            <p>Élégance intemporelle pour salles de bain et cuisines.</p>
+            <ul>
+              <li>Format 60x120</li>
+              <li>Effet marbre poli</li>
+              <li>Idéal pour murs décoratifs</li>
+            </ul>
+            <button class="btn secondary" data-product="Marbre Blanc Lux">Demander un devis</button>
+          </article>
+        </div>
+      </section>
+
+      <section id="services" class="section light">
+        <div class="section-title">
+          <h2>Un accompagnement complet</h2>
+          <p>Conseil, pose et suivi pour un rendu impeccable.</p>
+        </div>
+        <div class="service-grid">
+          <div class="service-card">
+            <h3>Conseil personnalisé</h3>
+            <p>Nous analysons vos besoins pour recommander les meilleurs matériaux.</p>
+          </div>
+          <div class="service-card">
+            <h3>Pose professionnelle</h3>
+            <p>Nos équipes garantissent une pose précise et durable.</p>
+          </div>
+          <div class="service-card">
+            <h3>Suivi & garanties</h3>
+            <p>Un interlocuteur unique pour assurer la qualité après chantier.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="devis" class="section">
+        <div class="section-title">
+          <h2>Demander un devis</h2>
+          <p>Indiquez le produit choisi et recevez votre estimation rapide.</p>
+        </div>
+        <form class="quote-form" id="quoteForm">
+          <div class="form-row">
+            <label>
+              Nom complet
+              <input type="text" name="name" placeholder="Votre nom" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="Votre email" required />
+            </label>
+          </div>
+          <div class="form-row">
+            <label>
+              Téléphone
+              <input type="tel" name="phone" placeholder="Votre téléphone" />
+            </label>
+            <label>
+              Produit sélectionné
+              <input type="text" name="product" id="productField" placeholder="Sélectionner un produit" required />
+            </label>
+          </div>
+          <label>
+            Détails du projet
+            <textarea name="details" rows="4" placeholder="Surface, délais, lieu d'intervention..."></textarea>
+          </label>
+          <button type="submit" class="btn primary">Envoyer la demande</button>
+          <p class="form-note">
+            Nous répondons sous 48h. Vous pouvez également nous contacter directement à
+            <a href="mailto:Info@smdrenov.be">Info@smdrenov.be</a>.
+          </p>
+        </form>
+      </section>
+    </main>
+
+    <footer id="contact" class="footer">
+      <div>
+        <h3>Smd Carrelage</h3>
+        <p>Votre partenaire carrelage pour chaque pièce de la maison.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Email : <a href="mailto:Info@smdrenov.be">Info@smdrenov.be</a></p>
+        <p>Devis gratuit et rapide.</p>
+      </div>
+      <div>
+        <h4>Réseaux</h4>
+        <p>Instagram • Facebook • Pinterest</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
